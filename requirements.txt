@@ -5,5 +5,5 @@ streamlit
 matplotlib
 seaborn
 jupyter
-fpdf
+fpdf2
 plotly
